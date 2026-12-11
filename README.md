@@ -9,7 +9,7 @@
 
 - 👨‍💻 Building **FoodResQ – AI-powered Surplus Food Platform** [FoodResQ](https://github.com/Prashi-codes/FoodResQ).
 - 🚀 Interested in Full Stack Development, AI and Software Engineering.
-- 📑 Check out my [Resume]([https://drive.google.com/file/d/1jbSpFmG3m0PYYlvYBMC_s2WW-99lQbxy/view?usp=sharing](https://drive.google.com/file/d/1E16wcth-cHfmvWnw4DnMlZeYF4z-vSv2/view?usp=sharing)).
+- 📑 Check out my [Resume](https://drive.google.com/file/d/1E16wcth-cHfmvWnw4DnMlZeYF4z-vSv2/view?usp=sharing).
 - 💻 Explore my projects on [GitHub](https://github.com/Prashi-codes).
 - 💬 Ask me about **Apps, Backend and Artificial Intelligence**
 - 📫 Reach out to me at **iamprashikr@gmail.com**
